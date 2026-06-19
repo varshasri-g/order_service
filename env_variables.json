@@ -1,0 +1,37 @@
+[
+  {
+    "env_name": "EVENTSTORE_GRPC_HOST",
+    "variable_type": "String",
+    "mandatory": false,
+    "default_value": "localhost",
+    "about_variable": "Hostname or IP address of the EventStoreDB gRPC endpoint"
+  },
+  {
+    "env_name": "EVENTSTORE_GRPC_PORT",
+    "variable_type": "Integer",
+    "mandatory": false,
+    "default_value": 2113,
+    "about_variable": "Port of the EventStoreDB gRPC endpoint"
+  },
+  {
+    "env_name": "EVENTSTORE_USERNAME",
+    "variable_type": "Password",
+    "mandatory": false,
+    "default_value": "admin",
+    "about_variable": "Username for EventStoreDB authentication"
+  },
+  {
+    "env_name": "EVENTSTORE_PASSWORD",
+    "variable_type": "Password",
+    "mandatory": false,
+    "default_value": "changeit",
+    "about_variable": "Password for EventStoreDB authentication"
+  },
+  {
+    "env_name": "LOG_LEVEL",
+    "variable_type": "String",
+    "mandatory": false,
+    "default_value": "INFO",
+    "about_variable": "Minimum level for logging messages (e.g., INFO, DEBUG, WARNING, ERROR)"
+  }
+]

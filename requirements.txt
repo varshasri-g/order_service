@@ -1,0 +1,7 @@
+pydantic==2.5.3
+eventstore-grpc==1.2.0
+python-json-logger==0.1.13
+python-dotenv==1.0.0
+grpcio==1.62.0
+grpcio-tools==1.62.0
+asyncio_throttle==0.1.2
